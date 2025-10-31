@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service</title>
+
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F5F5;
+    
+}
+
+.navbar {
+    
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #F5F5F5;
+    /* box-shadow: 0 2px 5px rgba(0,0,0,0.05); */
+    height: 80px;
+}
+
+.logo
+{
+    height: 40px;
+    margin-left: 70px;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-left img {
+    width: 30px;
+    height: 30px;
+}
+
+.navbar-left h1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: #000;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-right: 100px;
+}
+
+.navbar-right a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-right a:hover {
+    color: #b87333;
+}
+
+.navbar-right .phone {
+    font-weight: 600;
+    color: #333;
+}
+
+
+
+/*----------------------------------------------hero2 Section start------------------------------------------------*/
+
+
+.services
+{
+    text-align: center;
+    color: #333;
+    font-size: 36px;
+    margin-top: 80px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+
+p
+{
+    text-align: center;
+    color: #666;
+    
+    /* font-size: 18px; */
+    margin-top: 50px;
+    margin-bottom: 40px;
+    /* font-weight: 500; */
+}
+
+.service-container
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    margin: 40px 100px;
+}
+
+.serviceimg
+{
+    /* border: solid 2px black; */
+    width: 50%;
+    height: 500px;
+}
+
+img
+{
+    width: 100%;
+    height: 350px   ;
+}
+.servicessheading
+{
+    text-align: center;
+    color: #333;
+    font-size: 20px;
+    margin-top: 70px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}   
+    </style>
+    
+</head>
+<body>
+
+     <section class="navbar">
+        
+            <div >
+            <img class="logo" src="logo.jpg" alt="logo">
+            </div>
+            <div class="navbar-right">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="">Services</a>
+            
+            <a href="Contact.html">Contact</a>
+            </div>
+    </section >
+    <section class="hero2">
+        <h1 class="services">Our Services</h1>
+        <p>Let us help you make your dreams a reality.</p>
+    </section>
+    <section class="service-container">
+        <div class="serviceimg"> <img src="kitchen.jpg" alt=""><h2 class="servicessheading">kitchen</h2><p></p></div>
+        <div class="serviceimg"> <img src="bathroom.jpg" alt=""><h2 class="servicessheading">Bathrooms</h2><p></p></div>
+        <div class="serviceimg"> <img src="interiors.jpg" alt=""><h2 class="servicessheading">Interiors</h2><p></p></div>
+    </section>
+</body>
+</html>
